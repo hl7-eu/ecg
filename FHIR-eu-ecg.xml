@@ -4,6 +4,8 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
+<artifact id="StructureDefinition/composition-eu-ecg" key="StructureDefinition-composition-eu-ecg" name="Composition: ECG Report (EU)"/>
+<artifact id="Composition/composition-example-ecg" key="Composition-composition-example-ecg" name="Composition: ECG Report, normal sinus rhythm"/>
 <artifact id="StructureDefinition/diagnosticreport-eu-ecg" key="StructureDefinition-diagnosticreport-eu-ecg" name="DiagnosticReport: ECG Report (EU)"/>
 <artifact id="DiagnosticReport/diagnosticreport-example-ecg" key="DiagnosticReport-diagnosticreport-example-ecg" name="DiagnosticReport: ECG Report, normal sinus rhythm"/>
 <artifact id="ValueSet/ECGAgeUnitVS" key="ValueSet-ECGAgeUnitVS" name="ECG Age Unit (placeholder)"/>
@@ -12,6 +14,7 @@
 <artifact id="ValueSet/ECGApplicabilityStatusVS" key="ValueSet-ECGApplicabilityStatusVS" name="ECG Applicability Status (placeholder)"/>
 <artifact id="ValueSet/ECGChannelStatusVS" key="ValueSet-ECGChannelStatusVS" name="ECG Channel Status (placeholder)"/>
 <artifact id="ValueSet/ECGComparabilityVS" key="ValueSet-ECGComparabilityVS" name="ECG Comparability (placeholder)"/>
+<artifact id="StructureDefinition/ecg-comparison-with-prior" key="StructureDefinition-ecg-comparison-with-prior" name="ECG Comparison with Prior"/>
 <artifact id="ValueSet/ECGDataAbsentReasonVS" key="ValueSet-ECGDataAbsentReasonVS" name="ECG Data Absent Reason (placeholder)"/>
 <artifact id="ValueSet/ECGDefinitionTierVS" key="ValueSet-ECGDefinitionTierVS" name="ECG Definition Tier (placeholder)"/>
 <artifact id="ValueSet/ECGDerivedResultCategoryVS" key="ValueSet-ECGDerivedResultCategoryVS" name="ECG Derived Result Category (placeholder)"/>
@@ -35,6 +38,7 @@
 <artifact id="ValueSet/ECGOverallConclusionVS" key="ValueSet-ECGOverallConclusionVS" name="ECG Overall Conclusion (placeholder)"/>
 <artifact id="ValueSet/ECGPerformanceMetricVS" key="ValueSet-ECGPerformanceMetricVS" name="ECG Performance Metric (placeholder)"/>
 <artifact id="ValueSet/ECGQTcFormulaVS" key="ValueSet-ECGQTcFormulaVS" name="ECG Q Tc Formula (placeholder)"/>
+<artifact id="StructureDefinition/ecg-recommendation" key="StructureDefinition-ecg-recommendation" name="ECG Recommendation"/>
 <artifact id="ValueSet/ECGRecordingKindVS" key="ValueSet-ECGRecordingKindVS" name="ECG Recording Kind (placeholder)"/>
 <artifact id="ValueSet/ECGReviewStatusVS" key="ValueSet-ECGReviewStatusVS" name="ECG Review Status (placeholder)"/>
 <artifact id="ValueSet/ECGSignalOriginVS" key="ValueSet-ECGSignalOriginVS" name="ECG Signal Origin (placeholder)"/>
@@ -50,7 +54,9 @@
 <artifact id="StructureDefinition/EHDSECGResearchDataset" key="StructureDefinition-EHDSECGResearchDataset" name="ECG research dataset model"/>
 <artifact id="StructureDefinition/EHDSECGResearchRecord" key="StructureDefinition-EHDSECGResearchRecord" name="ECG research record model"/>
 <artifact id="StructureDefinition/EHDSECGResultDocument" key="StructureDefinition-EHDSECGResultDocument" name="ECG result document model"/>
+<artifact id="Observation/observation-example-ecg-examination" key="Observation-observation-example-ecg-examination" name="Observation: Resting 12-lead ECG examination"/>
 <artifact id="Patient/patient-example-ecg" key="Patient-patient-example-ecg" name="Patient: Example"/>
+<artifact id="Practitioner/practitioner-example-ecg" key="Practitioner-practitioner-example-ecg" name="Practitioner: Cardiologist"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="artifacts" name="Artifacts Summary"/>

@@ -101,7 +101,14 @@ groups:
       name: European ECG Report
       description: European ECG Report profiles.
       resources:
+        - StructureDefinition/composition-eu-ecg
         - StructureDefinition/diagnosticreport-eu-ecg
+    EcgExtensions:
+      name: Extensions
+      description: Extensions defined by this guide.
+      resources:
+        - StructureDefinition/ecg-comparison-with-prior
+        - StructureDefinition/ecg-recommendation
 
 instanceOptions:
   manualSliceOrdering: true
