@@ -9,7 +9,7 @@ The **ECG specific models** are defined by this Implementation Guide. They build
       <div class="callout-wrapper">
       <div class="callout-box">
         <strong>Not part of the EHDS logical models:</strong>
-            The ECG models listed in <a href="#ecg-logical-models-specified-by-this-guide">ECG Logical Models (specified by this guide)</a> are <strong>specified by this Implementation Guide</strong>. They are <strong>not</strong> part of the Xt-EHR EHDS Logical Information Models, nor of the EHDS logical information models referred to in Article 15 of the EHDS Regulation, even if their names use the <code>EHDS</code> prefix and they derive from Xt-EHR base models.
+            The ECG models listed in <a href="#ecg-logical-models-specified-by-this-guide">ECG Logical Models (specified by this guide)</a> are <span style="font-weight:bold">specified by this Implementation Guide</span>. They are <span style="font-weight:bold">not</span> part of the Xt-EHR EHDS Logical Information Models, nor of the EHDS logical information models referred to in Article 15 of the EHDS Regulation, even if their names use the <code>EHDS</code> prefix and they derive from Xt-EHR base models.
             They are based on the ESC EHDS ECG Standard (working draft v0.6), and are proposed as input for the future EHDS models covering ECG reports.
       </div>
       </div>
