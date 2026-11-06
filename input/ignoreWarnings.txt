@@ -1,0 +1,8 @@
+== Suppressed Messages ==
+# Add warning and/or information messages here after you've confirmed that they aren't really a problem
+# (And include comments like this justifying why)
+# See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
+
+# XtEHR Logical model is specified using HL7 FHIR R5 (no issues)
+This IG is version 4.0.1, while the IG 'xtehr.eu.ehds.models' is from version 5.0.0
+The ImplementationGuide is based on FHIR version 4.0.1 but package xtehr.eu.ehds.models#1.0.0 is based on FHIR version 5.0.0. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try

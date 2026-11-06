@@ -1,0 +1,107 @@
+id: hl7.fhir.eu.ecg
+canonical: http://hl7.eu/fhir/ecg
+name: Hl7EuEcgReportIg
+title: HL7 Europe Electrocardiogram (ECG) Report
+description: This guide describes how the Electrocardiogram (ECG) Report can be represented in the European realm.
+status: draft # draft | active | retired | unknown
+version: 0.1.0-ci-build #
+fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
+copyrightYear: 2026+
+license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
+releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+jurisdiction: http://unstats.un.org/unsd/methods/m49/m49.htm#150 "Europe" # urn:iso:std:iso:3166#EU
+publisher:
+  name: HL7 Europe
+  url: http://hl7.eu
+copyright: >-
+  Copyright HL7 Europe. Licensed under creative commons public domain (CC0 1.0).
+
+dependencies:
+  hl7.fhir.eu.base: 2.0.1
+  xtehr.eu.ehds.models: 1.0.0
+  hl7.fhir.uv.xver-r5.r4: 0.1.0
+  hl7.fhir.eu.extensions.r4:
+    uri: http://hl7.eu/fhir/extensions/ImplementationGuide/hl7.fhir.eu.extensions
+    version: 1.3.1
+
+pages:
+  index.md:
+    title: Home
+  introduction.md:
+    title: Introduction
+  logicalmodels.md:
+    title: Logical Models
+  modelmap.md:
+    title: Logical Model Mappings
+  knownIssues.md:
+    title: Known Issues
+  copyright.md:
+    title: Copyright
+  crossversionanalysis.md:
+    title: Cross-version Analysis
+  downloads.md:
+    title: Downloads
+  dependencies.md:
+    title: Dependencies
+  expansion-params.md:
+    title: Expansion Parameters
+  authors.md:
+    title: Authors and Contributors
+  changes.md:
+    title: Change Log
+
+parameters: # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
+  # multi-language support (hl7.fhir.template -> fhir2.base.template)
+  i18n-default-lang: en
+
+  apply-contact: true
+  apply-jurisdiction: true
+  apply-publisher: true
+  apply-version: true
+  show-inherited-invariants: true
+  usage-stats-opt-out: true
+  # TODO: assign the OID root for this guide (EPS uses 2.16.840.1.113883.2.51.22.3)
+  # auto-oid-root: 2.16.840.1.113883.2.51.22.x
+
+menu:
+  Home: index.html
+  Introduction:
+    Introduction: introduction.html
+  Functional:
+    Logical Models: logicalmodels.html
+  Implementation:
+    Logical Model Mappings: modelmap.html
+  About:
+    Authors and Contributors: authors.html
+    Known Issues: knownIssues.html
+    Downloads: downloads.html
+    Dependencies: dependencies.html
+    Expansion Parameters: expansion-params.html
+    Change Log: changes.html
+    Copyright: copyright.html
+    Cross-version Analysis: crossversionanalysis.html
+  Artifacts: artifacts.html
+
+groups:
+    EcgLogicalModels:
+      name: ECG Logical Models
+      description: ECG logical models specified by this guide. They are not part of the EHDS logical models (see the Logical Models page).
+      resources:
+        - StructureDefinition/EHDSECGReport
+        - StructureDefinition/EHDSECGResultDocument
+        - StructureDefinition/EHDSECGExamination
+        - StructureDefinition/EHDSECGRecording
+        - StructureDefinition/EHDSECGDerivedResult
+        - StructureDefinition/EHDSECGAnnotationSet
+        - StructureDefinition/EHDSECGAlgorithm
+        - StructureDefinition/EHDSECGBiomarkerDefinition
+        - StructureDefinition/EHDSECGResearchRecord
+        - StructureDefinition/EHDSECGResearchDataset
+    EuEcgReport:
+      name: European ECG Report
+      description: European ECG Report profiles.
+      resources:
+        - StructureDefinition/diagnosticreport-eu-ecg
+
+instanceOptions:
+  manualSliceOrdering: true

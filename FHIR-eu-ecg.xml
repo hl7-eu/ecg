@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ciUrl="" defaultVersion="current" defaultWorkgroup="eu" url="http://hl7.eu/fhir/ecg">
+<version code="current" url=""/>
+<artifactPageExtension value="-definitions"/>
+<artifactPageExtension value="-examples"/>
+<artifactPageExtension value="-mappings"/>
+<artifact id="StructureDefinition/diagnosticreport-eu-ecg" key="StructureDefinition-diagnosticreport-eu-ecg" name="DiagnosticReport: ECG Report (EU)"/>
+<artifact id="DiagnosticReport/diagnosticreport-example-ecg" key="DiagnosticReport-diagnosticreport-example-ecg" name="DiagnosticReport: ECG Report, normal sinus rhythm"/>
+<artifact id="ValueSet/ECGAgeUnitVS" key="ValueSet-ECGAgeUnitVS" name="ECG Age Unit (placeholder)"/>
+<artifact id="ValueSet/ECGAmplitudeUnitVS" key="ValueSet-ECGAmplitudeUnitVS" name="ECG Amplitude Unit (placeholder)"/>
+<artifact id="ValueSet/ECGAnnotationVS" key="ValueSet-ECGAnnotationVS" name="ECG Annotation (placeholder)"/>
+<artifact id="ValueSet/ECGApplicabilityStatusVS" key="ValueSet-ECGApplicabilityStatusVS" name="ECG Applicability Status (placeholder)"/>
+<artifact id="ValueSet/ECGChannelStatusVS" key="ValueSet-ECGChannelStatusVS" name="ECG Channel Status (placeholder)"/>
+<artifact id="ValueSet/ECGComparabilityVS" key="ValueSet-ECGComparabilityVS" name="ECG Comparability (placeholder)"/>
+<artifact id="ValueSet/ECGDataAbsentReasonVS" key="ValueSet-ECGDataAbsentReasonVS" name="ECG Data Absent Reason (placeholder)"/>
+<artifact id="ValueSet/ECGDefinitionTierVS" key="ValueSet-ECGDefinitionTierVS" name="ECG Definition Tier (placeholder)"/>
+<artifact id="ValueSet/ECGDerivedResultCategoryVS" key="ValueSet-ECGDerivedResultCategoryVS" name="ECG Derived Result Category (placeholder)"/>
+<artifact id="ValueSet/ECGDerivedResultTypeVS" key="ValueSet-ECGDerivedResultTypeVS" name="ECG Derived Result Type (placeholder)"/>
+<artifact id="ValueSet/ECGDisplayLayoutVS" key="ValueSet-ECGDisplayLayoutVS" name="ECG Display Layout (placeholder)"/>
+<artifact id="ValueSet/ECGDocumentTypeVS" key="ValueSet-ECGDocumentTypeVS" name="ECG Document Type (placeholder)"/>
+<artifact id="ValueSet/ECGDurationUnitVS" key="ValueSet-ECGDurationUnitVS" name="ECG Duration Unit (placeholder)"/>
+<artifact id="ValueSet/ECGExaminationKindVS" key="ValueSet-ECGExaminationKindVS" name="ECG Examination Kind (placeholder)"/>
+<artifact id="ValueSet/ECGExecutionContextVS" key="ValueSet-ECGExecutionContextVS" name="ECG Execution Context (placeholder)"/>
+<artifact id="ValueSet/ECGFileFormatVS" key="ValueSet-ECGFileFormatVS" name="ECG File Format (placeholder)"/>
+<artifact id="ValueSet/ECGFilterTypeVS" key="ValueSet-ECGFilterTypeVS" name="ECG Filter Type (placeholder)"/>
+<artifact id="ValueSet/ECGFindingVS" key="ValueSet-ECGFindingVS" name="ECG Finding (placeholder)"/>
+<artifact id="ValueSet/ECGInputRoleVS" key="ValueSet-ECGInputRoleVS" name="ECG Input Role (placeholder)"/>
+<artifact id="ValueSet/ECGLabelProvenanceVS" key="ValueSet-ECGLabelProvenanceVS" name="ECG Label Provenance (placeholder)"/>
+<artifact id="ValueSet/ECGLeadVS" key="ValueSet-ECGLeadVS" name="ECG Lead (placeholder)"/>
+<artifact id="ValueSet/ECGLeadSystemVS" key="ValueSet-ECGLeadSystemVS" name="ECG Lead System (placeholder)"/>
+<artifact id="ValueSet/ECGLegacyReasonVS" key="ValueSet-ECGLegacyReasonVS" name="ECG Legacy Reason (placeholder)"/>
+<artifact id="ValueSet/ECGLinkedDataTypeVS" key="ValueSet-ECGLinkedDataTypeVS" name="ECG Linked Data Type (placeholder)"/>
+<artifact id="ValueSet/ECGMeasurementBasisVS" key="ValueSet-ECGMeasurementBasisVS" name="ECG Measurement Basis (placeholder)"/>
+<artifact id="ValueSet/ECGOutputKindVS" key="ValueSet-ECGOutputKindVS" name="ECG Output Kind (placeholder)"/>
+<artifact id="ValueSet/ECGOverallConclusionVS" key="ValueSet-ECGOverallConclusionVS" name="ECG Overall Conclusion (placeholder)"/>
+<artifact id="ValueSet/ECGPerformanceMetricVS" key="ValueSet-ECGPerformanceMetricVS" name="ECG Performance Metric (placeholder)"/>
+<artifact id="ValueSet/ECGQTcFormulaVS" key="ValueSet-ECGQTcFormulaVS" name="ECG Q Tc Formula (placeholder)"/>
+<artifact id="ValueSet/ECGRecordingKindVS" key="ValueSet-ECGRecordingKindVS" name="ECG Recording Kind (placeholder)"/>
+<artifact id="ValueSet/ECGReviewStatusVS" key="ValueSet-ECGReviewStatusVS" name="ECG Review Status (placeholder)"/>
+<artifact id="ValueSet/ECGSignalOriginVS" key="ValueSet-ECGSignalOriginVS" name="ECG Signal Origin (placeholder)"/>
+<artifact id="ValueSet/ECGTransformationTypeVS" key="ValueSet-ECGTransformationTypeVS" name="ECG Transformation Type (placeholder)"/>
+<artifact id="ValueSet/ECGUseTierVS" key="ValueSet-ECGUseTierVS" name="ECG Use Tier (placeholder)"/>
+<artifact id="StructureDefinition/EHDSECGAlgorithm" key="StructureDefinition-EHDSECGAlgorithm" name="ECG algorithm model"/>
+<artifact id="StructureDefinition/EHDSECGAnnotationSet" key="StructureDefinition-EHDSECGAnnotationSet" name="ECG annotation set model"/>
+<artifact id="StructureDefinition/EHDSECGBiomarkerDefinition" key="StructureDefinition-EHDSECGBiomarkerDefinition" name="ECG biomarker definition model"/>
+<artifact id="StructureDefinition/EHDSECGDerivedResult" key="StructureDefinition-EHDSECGDerivedResult" name="ECG derived result model"/>
+<artifact id="StructureDefinition/EHDSECGExamination" key="StructureDefinition-EHDSECGExamination" name="ECG examination model"/>
+<artifact id="StructureDefinition/EHDSECGRecording" key="StructureDefinition-EHDSECGRecording" name="ECG recording model"/>
+<artifact id="StructureDefinition/EHDSECGReport" key="StructureDefinition-EHDSECGReport" name="ECG report model"/>
+<artifact id="StructureDefinition/EHDSECGResearchDataset" key="StructureDefinition-EHDSECGResearchDataset" name="ECG research dataset model"/>
+<artifact id="StructureDefinition/EHDSECGResearchRecord" key="StructureDefinition-EHDSECGResearchRecord" name="ECG research record model"/>
+<artifact id="StructureDefinition/EHDSECGResultDocument" key="StructureDefinition-EHDSECGResultDocument" name="ECG result document model"/>
+<artifact id="Patient/patient-example-ecg" key="Patient-patient-example-ecg" name="Patient: Example"/>
+<page key="NA" name="(NA)"/>
+<page key="many" name="(many)"/>
+<page key="artifacts" name="Artifacts Summary"/>
+<page key="authors" name="Authors and Contributors"/>
+<page key="changes" name="Change Log"/>
+<page key="copyright" name="Copyright"/>
+<page key="crossversionanalysis" name="Cross-version Analysis"/>
+<page key="dependencies" name="Dependencies"/>
+<page key="downloads" name="Downloads"/>
+<page key="expansion-params" name="Expansion Parameters"/>
+<page key="index" name="Home"/>
+<page key="introduction" name="Introduction"/>
+<page key="knownIssues" name="Known Issues"/>
+<page key="modelmap" name="Logical Model Mappings"/>
+<page key="logicalmodels" name="Logical Models"/>
+<page key="toc" name="Table of Contents"/>
+</specification>
