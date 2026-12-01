@@ -2,6 +2,6 @@
 
 HL7 Europe Electrocardiogram (ECG) Report FHIR Implementation Guide
 
-> **Proof of Concept**, created for exemplification purposes.
+Continuous build: https://build.fhir.org/ig/hl7-eu/ecg/
 
 Issues: https://github.com/hl7-eu/ecg/issues
