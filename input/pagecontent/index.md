@@ -10,7 +10,7 @@
 ">
   <strong>&#9888; Warning: Proof of Concept</strong><br/>
   This Implementation Guide is a <strong>Proof of Concept</strong>, created for <strong>exemplification purposes only</strong>.
-  It is <strong>not an HL7 Europe product</strong>, and it is not intended for implementation.<br/><br/>
+  It is not intended for implementation.<br/><br/>
   Its content is derived from the <em>"An ECG Standard for the European Health Data Space"</em> Working Draft v0.6, produced by the European Society of Cardiology (ESC) Task Force.
 </div>
 
