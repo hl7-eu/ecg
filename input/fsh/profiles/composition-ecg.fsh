@@ -45,7 +45,7 @@ Description: "Clinical document used to represent an Electrocardiogram (ECG) Rep
 Mapping: CompositionEcgEu-to-EHDSECGReport
 Source: CompositionEcgEu
 Target: "http://hl7.eu/fhir/ecg/StructureDefinition/EHDSECGReport"
-Id: EHDSECGReport
+Id: EHDSECGReport-composition
 Title: "ECG report model (EHDSECGReport)"
 Description: "Mapping of the Composition: ECG Report (EU) profile to the EHDSECGReport logical model. The structured content is mapped in DiagnosticReportEcgEu."
 * -> "EHDSECGReport.header"

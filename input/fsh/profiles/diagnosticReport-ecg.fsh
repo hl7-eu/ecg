@@ -104,7 +104,7 @@ Expression: "presentedForm.all(data.exists() or url.exists())"
 Mapping: DiagnosticReportEcgEu-to-EHDSECGReport
 Source: DiagnosticReportEcgEu
 Target: "http://hl7.eu/fhir/ecg/StructureDefinition/EHDSECGReport"
-Id: EHDSECGReport
+Id: EHDSECGReport-diagnosticreport
 Title: "ECG report model (EHDSECGReport)"
 Description: "Mapping of the DiagnosticReport: ECG Report (EU) profile to the EHDSECGReport logical model. Document-level elements are mapped in CompositionEcgEu."
 * -> "EHDSECGReport"
