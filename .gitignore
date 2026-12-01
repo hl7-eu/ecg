@@ -43,3 +43,8 @@ __pycache__/
 ############################
 .index.db
 .index.json
+
+# Local build scripts (not in the repository) #
+################################################
+/_build.bat
+/_build.sh
